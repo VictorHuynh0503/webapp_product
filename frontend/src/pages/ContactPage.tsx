@@ -43,7 +43,8 @@ export const ContactPage: React.FC = () => {
               </div>
               <div>
                 <h3 className="font-semibold text-gray-900">Address</h3>
-                <p className="text-gray-600">123 Shop Street<br />City, State 12345<br />United States</p>
+                {/* <p className="text-gray-600">123 Shop Street<br />City, State 12345<br />United States</p> */}
+                <p className="text-gray-600">City, Ho Chi Minh<br />Vietnam</p>  
               </div>
             </div>
 
@@ -64,8 +65,8 @@ export const ContactPage: React.FC = () => {
               </div>
               <div>
                 <h3 className="font-semibold text-gray-900">Phone</h3>
-                <p className="text-gray-600">+1 (555) 123-4567</p>
-                <p className="text-gray-600">Mon-Fri: 9AM-6PM EST</p>
+                <p className="text-gray-600">+84 375768834</p>
+                <p className="text-gray-600">Mon-Fri: 9AM-6PM VNT</p>
               </div>
             </div>
           </div>
